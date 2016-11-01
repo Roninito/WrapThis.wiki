@@ -3,7 +3,7 @@ Welcome to the WrapThis wiki!
 
 WrapThis is an Xcode 8 extension that allows you to embed your selected code into a func. 
 
-After wrapping the code, you can Cut & Paste it as you would like.
+After wrapping the code, you can cut (`⌘ + x`) and paste (`⌘ + v`) it as you would like.
 
 You can also use the Xcode shortcuts: `⌥ + ⌘ + [`  and `⌘ + ⌥ + ]` to move the code up and down the scope of the current file. 
 
